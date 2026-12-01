@@ -16,7 +16,7 @@
 | Total APIs | 10 |
 | 🟢 Online | 10 |
 | 🔴 Offline | 0 |
-| Last Updated | 11/30/2026, 1:52:05 PM (GMT+7) |
+| Last Updated | 12/1/2026, 9:54:24 PM (GMT+7) |
 
 ---
 
@@ -90,5 +90,5 @@
 </p>
 
 <p align="center">
-  🕐 Last updated: 11/30/2026, 1:52:05 PM
+  🕐 Last updated: 12/1/2026, 9:54:24 PM
 </p>
