@@ -40,6 +40,7 @@
 | [Together AI](https://www.together.ai/) | $5 free credit on signup | No 🟢 | 🟢 Online |
 | [OpenAI API](https://platform.openai.com/) | No permanent Free Tier (Only trial credit, usually expires) | Yes 🔴 | 🟢 Online |
 | [Anthropic Claude API](https://console.anthropic.com/) | $5 credit when registering with valid phone | Yes 🔴 | 🟢 Online |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, tools+reasoning supported, all models trained by Seb AI Inc; Seb AI Studio https://sebaioffical.lovable.app/webstudio, API https://sebaioffical.lovable.app/api/sebaiapi | No 🟢 | 🟢 Online |
 
 ---
 
